@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or private paths if they exist
+Disallow: /admin/
+Disallow: /cgi-bin/
+Disallow: /tmp/
+
+# Crawl delay (optional, helps with server load)
+Crawl-delay: 10
+
+# Sitemap location
+Sitemap: https://www.realestateinstitute.co.ke/sitemap.xml
