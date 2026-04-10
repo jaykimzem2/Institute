@@ -1,0 +1,16 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Local server files
+.htaccess
+php.ini
+
+# Temp files
+*.log
+tmp/
+temp/
